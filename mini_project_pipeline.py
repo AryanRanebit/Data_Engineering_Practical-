@@ -5,7 +5,7 @@ End-to-End Data Engineering Pipeline & Star Schema Data Warehouse Architecture
 ====================================================================================================
 
 Authors:
-- Aryan Rane (Roll No. 38 | Student ID: 5135872 | T.Y. Data Science)
+- Aryan Rane (T.Y. Data Science)
 - Om Bichave (Partner | T.Y. Data Science)
 
 Architecture Flow:
@@ -45,7 +45,7 @@ import pandas as pd
 def run_pipeline(db_path: str = "enterprise_data_warehouse.db"):
     print("=" * 80)
     print("   DATA ENGINEERING MINI PROJECT — END-TO-END PIPELINE EXECUTION")
-    print("   Project Team: Aryan Rane (Roll No. 38) & Om Bichave")
+    print("   Project Team: Aryan Rane & Om Bichave")
     print("=" * 80)
 
     # -------------------------------------------------------------------------
