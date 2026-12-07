@@ -12,8 +12,6 @@ Comprehensive academic and practical journal repository containing **Practicals 
 ## 👨‍🎓 Student & Team Information
 
 - **Student Name:** Aryan Rane
-- **Roll Number:** 38
-- **Student ID:** 5135872
 - **Class / Academic Year:** T.Y. Data Science (Semester VI)
 - **Mini Project Partner (Group of 2):** Om Bichave
 
@@ -232,6 +230,6 @@ Navigate to **Practical 10: Mini Project** (Cells 56 to 68) and execute sequenti
 
 ## 🎓 Academic Integrity & Submission
 This repository has been prepared and submitted by:
-- **Aryan Rane** (Roll No. 38, Student ID: 5135872, T.Y. Data Science)
+- **Aryan Rane** (T.Y. Data Science)
 - Partner: **Om Bichave** (T.Y. Data Science)
 All practical aims, theory, methodologies, schema definitions, and analytical scripts strictly conform to university academic standards.
